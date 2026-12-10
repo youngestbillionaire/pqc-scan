@@ -1,0 +1,7 @@
+node_modules/
+bun.exe
+*.log
+lists/*-top-1m.csv
+results/*.jsonl
+results/*.csv
+results/*.summary.json
