@@ -1,0 +1,10 @@
+{
+  "name": "pqc-scan",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Measure whether public TLS endpoints negotiate the hybrid post-quantum key exchange X25519MLKEM768.",
+  "dependencies": {
+    "@noble/post-quantum": "0.8.0"
+  }
+}
